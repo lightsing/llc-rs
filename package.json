@@ -1,7 +1,7 @@
 {
   "name": "@lightsing/llc-zh-cn",
-  "version": "1.0.1795081439",
-  "githubTag": "2026111901",
+  "version": "1.0.1795845087",
+  "githubTag": "2026112801",
   "description": "**Unofficial** NPM distribution of LocalizeLimbusCompany assets.",
   "publishConfig": {
     "access": "public"
